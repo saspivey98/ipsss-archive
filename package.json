@@ -1,0 +1,39 @@
+{
+  "name": "ipsss",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "build-typesense": "cd typesense && mkdir typesense-data && docker-compose up"
+  },
+  "dependencies": {
+    "@heroicons/react": "latest",
+    "@nextui-org/react": "latest",
+    "@tremor/react": "latest",
+    "algoliasearch": "latest",
+    "ipsss": "file:",
+    "next": "latest",
+    "next-auth": "^4.24.7",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-instantsearch": "latest",
+    "react-instantsearch-dom": "^6.40.4",
+    "react-instantsearch-hooks-web": "^6.47.3",
+    "react-instantsearch-nextjs": "latest",
+    "swr": "^2.2.5",
+    "typesense": "^1.8.2",
+    "typesense-instantsearch-adapter": "^2.8.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.0.3",
+    "mini-css-extract-plugin": "^2.9.0",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  }
+}
